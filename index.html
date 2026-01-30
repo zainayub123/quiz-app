@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Box</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+
+    <div id="quiz-box">
+
+        <h1>Quiz App</h1>
+
+        <h2 id="timer"></h2>
+
+        <h2 id="ques"></h2>
+
+        <div id="options-container">
+            <label>
+                <input type="radio" class="options" value="1" onclick="clicked()">
+                <span id="opt1"></span>
+            </label>
+
+            <label>
+                <input type="radio" class="options" value="2" onclick="clicked()">
+                <span id="opt2"></span>
+            </label>
+
+            <label>
+                <input type="radio" class="options" value="3" onclick="clicked()">
+                <span id="opt3"></span>
+            </label>
+        </div>
+
+        <button id="btn" disabled onclick="nextQuestion()">Next</button>
+
+        
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
+
